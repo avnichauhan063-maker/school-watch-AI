@@ -1,0 +1,1118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#173B67" />
+  <meta name="description" content="SchoolWatch AI - AI-powered public school monitoring and complaint management platform for Uttar Pradesh, India. Every School Deserves Better." />
+  <title>SchoolWatch AI — Every School Deserves Better</title>
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;850&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Sticky Demo Banner -->
+  <aside class="demo-banner" id="demo-mode-top-banner" role="alert" aria-label="Demo Prototype Notice">
+    <div class="demo-banner-content">
+      <span class="demo-banner-tag" data-i18n="demo_banner_title">DEMO PROTOTYPE</span>
+      <span class="demo-banner-text" data-i18n="demo_banner_text">
+        DEMO MODE — This prototype is not an official government complaint portal. Submissions are stored locally for demonstration and are not forwarded to government departments.
+      </span>
+      <button type="button" class="demo-banner-close" id="btn-dismiss-demo-banner" title="Dismiss notice" aria-label="Dismiss banner">&times;</button>
+    </div>
+  </aside>
+
+  <!-- Site Navigation Header -->
+  <header class="site-header">
+    <div class="header-container">
+      <a href="#home" class="brand-wrapper" aria-label="SchoolWatch AI Homepage">
+        <div class="brand-shield" aria-hidden="true">🏫</div>
+        <div class="brand-text-col">
+          <span class="brand-title">SchoolWatch<span>AI</span></span>
+          <span class="brand-sub" data-i18n="state_pilot">Uttar Pradesh Pilot</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu">
+          <li><a href="#home" class="nav-link active" data-i18n="nav_home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-i18n="nav_about">About</a></li>
+          <li><a href="#report" class="nav-link" data-i18n="nav_report">Report Problem</a></li>
+          <li><a href="#schools" class="nav-link" data-i18n="nav_schools">Find School</a></li>
+          <li><a href="#track" class="nav-link" data-i18n="nav_track">Track Complaint</a></li>
+          <li><a href="#dashboard" class="nav-link" data-i18n="nav_dashboard">Public Dashboard</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="header-actions">
+        <!-- Language Switcher -->
+        <button type="button" class="lang-toggle-btn" aria-label="Switch Language / भाषा बदलें">
+          🌐 <span class="lang-toggle-label">हिन्दी</span>
+        </button>
+
+        <!-- CTA Button -->
+        <a href="#report" class="btn-header-cta" data-i18n="hero_cta_report">
+          ⚠️ Report a Problem
+        </a>
+
+        <!-- Mobile Menu Toggle -->
+        <button type="button" class="hamburger-btn" id="mobile-menu-toggle" aria-label="Open mobile menu" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-nav-drawer" id="mobile-menu" aria-label="Mobile Navigation">
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="mobile-nav-link" data-i18n="nav_home">Home</a></li>
+        <li><a href="#about" class="mobile-nav-link" data-i18n="nav_about">About</a></li>
+        <li><a href="#report" class="mobile-nav-link" data-i18n="nav_report">Report Problem</a></li>
+        <li><a href="#schools" class="mobile-nav-link" data-i18n="nav_schools">Find School</a></li>
+        <li><a href="#track" class="mobile-nav-link" data-i18n="nav_track">Track Complaint</a></li>
+        <li><a href="#dashboard" class="mobile-nav-link" data-i18n="nav_dashboard">Public Dashboard</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Main Multi-View Content -->
+  <main class="main-content" id="main-content">
+
+    <!-- =========================================================
+         VIEW 1: HOMEPAGE (#home)
+         ========================================================= -->
+    <section class="page-view active" id="view-home" data-page="home">
+      <!-- Hero Section -->
+      <section class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-content-col">
+            <div class="hero-kicker-badge">
+              <span>🇮🇳</span>
+              <span data-i18n="hero_badge">Citizen-Powered Public School Monitoring</span>
+            </div>
+
+            <h1 class="hero-title" data-i18n="hero_title">
+              Every School Deserves Better.
+            </h1>
+
+            <p class="hero-subtitle" data-i18n="hero_subtitle">
+              Your voice can improve government schools. Report infrastructure problems, track official action in real-time, and help create safer, dignified educational environments across Uttar Pradesh.
+            </p>
+
+            <div class="hero-cta-group">
+              <a href="#report" class="btn-primary" data-i18n="hero_cta_report">
+                ⚠️ Report a Problem
+              </a>
+              <a href="#track" class="btn-secondary" data-i18n="hero_cta_track">
+                🔍 Track Complaint
+              </a>
+            </div>
+
+            <!-- Quick ID Tracking Box inside Hero -->
+            <div class="hero-quick-track-card">
+              <div class="hero-quick-label">
+                <span>Direct Status Lookup</span>
+                <span class="text-muted">Enter 11-digit ID</span>
+              </div>
+              <div class="quick-search-box">
+                <input
+                  type="text"
+                  class="quick-search-input"
+                  id="hero-quick-track-input"
+                  placeholder="e.g. UP-2026-104921"
+                  aria-label="Enter Complaint ID"
+                />
+                <button type="button" class="btn-navy" id="btn-hero-quick-track" data-i18n="hero_quick_search_btn">
+                  Track
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Illustration / Visual Mockup -->
+          <div class="hero-visual-col">
+            <div class="hero-visual-card">
+              <div class="visual-card-header">
+                <div class="visual-card-title">
+                  <span>🏛️</span>
+                  <span>Live District Intake Queue</span>
+                </div>
+                <span class="badge-status status-action-in-progress">Action In Progress</span>
+              </div>
+
+              <!-- Mockup Feed Item 1 -->
+              <div class="visual-mockup-item">
+                <div class="mockup-item-top">
+                  <span class="mockup-school-name">Primary School Daurala No. 1</span>
+                  <span class="badge-priority priority-high">High Urgency</span>
+                </div>
+                <p class="mockup-issue-desc">
+                  Submersible water pump coil burnt out. 180+ students without clean water.
+                </p>
+                <div class="mockup-ai-badge">
+                  <span>🤖</span> AI Photo Tag: Water Infrastructure Defect (94% confidence)
+                </div>
+              </div>
+
+              <!-- Mockup Feed Item 2 -->
+              <div class="visual-mockup-item">
+                <div class="mockup-item-top">
+                  <span class="mockup-school-name">Composite School Sarojini Nagar</span>
+                  <span class="badge-status status-under-verification">Under Verification</span>
+                </div>
+                <p class="mockup-issue-desc">
+                  Ceiling plaster cracked in Classroom 4. PWD safety audit requested.
+                </p>
+                <div class="mockup-ai-badge">
+                  <span>🤖</span> AI Priority: Critical Structural Risk
+                </div>
+              </div>
+
+              <!-- Mockup Verified Banner -->
+              <div style="font-size: 0.78rem; color: #64748B; text-align: center; margin-top: 8px;">
+                ✓ Human verification mandatory on every citizen report
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Live Statistics Counter -->
+      <section class="stats-section" aria-label="Platform Statistics">
+        <div class="container stats-grid">
+          <div class="stat-card">
+            <div class="stat-value" id="stat-total-val">8</div>
+            <div class="stat-label" data-i18n="stat_total">Total Complaints</div>
+            <span class="stat-sub-tag" data-i18n="stat_demo_label">Demo Data</span>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value" id="stat-verified-val">7</div>
+            <div class="stat-label" data-i18n="stat_verified">Verified Issues</div>
+            <span class="stat-sub-tag" data-i18n="stat_demo_label">Demo Data</span>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value" id="stat-resolved-val">2</div>
+            <div class="stat-label" data-i18n="stat_resolved">Resolved On-Ground</div>
+            <span class="stat-sub-tag" data-i18n="stat_demo_label">Demo Data</span>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value" id="stat-pending-val">5</div>
+            <div class="stat-label" data-i18n="stat_pending">Active in Pipeline</div>
+            <span class="stat-sub-tag" data-i18n="stat_demo_label">Demo Data</span>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value" id="stat-schools-val">10</div>
+            <div class="stat-label" data-i18n="stat_schools">Schools Covered</div>
+            <span class="stat-sub-tag" data-i18n="stat_demo_label">Demo Data</span>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value" id="stat-districts-val">10</div>
+            <div class="stat-label" data-i18n="stat_districts">Districts Monitored</div>
+            <span class="stat-sub-tag" data-i18n="stat_demo_label">Demo Data</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- How SchoolWatch AI Works -->
+      <section class="how-it-works-section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">Transparent Civic Workflow</span>
+            <h2 class="section-title" data-i18n="hiw_title">How SchoolWatch AI Works</h2>
+            <p class="section-subtitle" data-i18n="hiw_subtitle">
+              Four transparent steps from public reporting to ground-level resolution
+            </p>
+          </div>
+
+          <div class="steps-grid">
+            <div class="step-card">
+              <div class="step-num-pill">1</div>
+              <h3 class="step-title" data-i18n="hiw_step1_title">1. Report the Issue</h3>
+              <p class="step-desc" data-i18n="hiw_step1_desc">
+                Any student, parent, or citizen can report infrastructure defects without creating an account.
+              </p>
+            </div>
+
+            <div class="step-card">
+              <div class="step-num-pill">2</div>
+              <h3 class="step-title" data-i18n="hiw_step2_title">2. AI Assist & Priority</h3>
+              <p class="step-desc" data-i18n="hiw_step2_desc">
+                AI classifies the issue, tags urgency, and detects duplicates. All outputs are verified by humans.
+              </p>
+            </div>
+
+            <div class="step-card">
+              <div class="step-num-pill">3</div>
+              <h3 class="step-title" data-i18n="hiw_step3_title">3. Official Inspection</h3>
+              <p class="step-desc" data-i18n="hiw_step3_desc">
+                District Education Officers (BSA/BEO) inspect on-site and assign work to departments (PWD/Jal Nigam).
+              </p>
+            </div>
+
+            <div class="step-card">
+              <div class="step-num-pill">4</div>
+              <h3 class="step-title" data-i18n="hiw_step4_title">4. Action & Public Proof</h3>
+              <p class="step-desc" data-i18n="hiw_step4_desc">
+                Repairs are carried out and resolution remarks with photo evidence are published openly.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10 Complaint Categories -->
+      <section class="categories-section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">Comprehensive Scope</span>
+            <h2 class="section-title" data-i18n="cat_title">Infrastructure Complaint Categories</h2>
+            <p class="section-subtitle" data-i18n="cat_subtitle">
+              Covering 10 vital parameters of school dignity and child safety
+            </p>
+          </div>
+
+          <!-- Dynamic Categories Grid -->
+          <div class="categories-grid" id="home-categories-grid">
+            <!-- Populated dynamically by app.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Recently Reported Issues Live Feed -->
+      <section class="recent-complaints-section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">Live Stream</span>
+            <h2 class="section-title" data-i18n="recent_title">Recently Reported School Issues</h2>
+            <p class="section-subtitle" data-i18n="recent_subtitle">
+              Real-time intake stream with live verification and workflow progress
+            </p>
+          </div>
+
+          <!-- Recent Cards Grid -->
+          <div class="recent-feed-grid" id="home-recent-complaints-grid">
+            <!-- Populated dynamically by app.js -->
+          </div>
+
+          <div style="text-align: center; margin-top: 36px;">
+            <a href="#dashboard" class="btn-secondary" data-i18n="recent_view_full">
+              View Full Transparency Feed &rarr;
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Core Features Grid -->
+      <section class="how-it-works-section" style="background: var(--color-white); border-top: 1px solid var(--color-border);">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-kicker">Platform Pillars</span>
+            <h2 class="section-title" data-i18n="feat_title">Designed for Public Accountability</h2>
+            <p class="section-subtitle" data-i18n="feat_subtitle">
+              State-of-the-art civic technology ensuring no student's right to safe facilities is ignored
+            </p>
+          </div>
+
+          <div class="steps-grid" style="grid-template-columns: repeat(3, 1fr);">
+            <div class="step-card">
+              <div class="step-num-pill">📢</div>
+              <h3 class="step-title" data-i18n="feat_1_title">Open to Every Citizen</h3>
+              <p class="step-desc" data-i18n="feat_1_desc">
+                No password, login, or institutional connection required. Report any government school anywhere in UP.
+              </p>
+            </div>
+            <div class="step-card">
+              <div class="step-num-pill">🤖</div>
+              <h3 class="step-title" data-i18n="feat_2_title">Assistive AI Intelligence</h3>
+              <p class="step-desc" data-i18n="feat_2_desc">
+                Computer vision and NLP assist in urgency triage and category tagging under strict human supervision.
+              </p>
+            </div>
+            <div class="step-card">
+              <div class="step-num-pill">🔒</div>
+              <h3 class="step-title" data-i18n="feat_3_title">Tamper-Proof Tracking</h3>
+              <p class="step-desc" data-i18n="feat_3_desc">
+                Every complaint gets a permanent unique ID (UP-2026-XXXXXX) with timestamped milestone audits.
+              </p>
+            </div>
+            <div class="step-card">
+              <div class="step-num-pill">🛡️</div>
+              <h3 class="step-title" data-i18n="feat_4_title">Child & Privacy Protection</h3>
+              <p class="step-desc" data-i18n="feat_4_desc">
+                Zero public display of student faces or reporter personal numbers. Clean public safety standards.
+              </p>
+            </div>
+            <div class="step-card">
+              <div class="step-num-pill">📊</div>
+              <h3 class="step-title" data-i18n="feat_5_title">District Accountability</h3>
+              <p class="step-desc" data-i18n="feat_5_desc">
+                Granular metrics by District, Block, and Department highlighting prompt actions and backlogs.
+              </p>
+            </div>
+            <div class="step-card">
+              <div class="step-num-pill">📥</div>
+              <h3 class="step-title" data-i18n="feat_6_title">Public Transparency Data</h3>
+              <p class="step-desc" data-i18n="feat_6_desc">
+                Freely accessible public dashboards with CSV downloads promoting civic engagement and RTI openness.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Citizen CTA Strip -->
+      <section class="citizen-cta-section">
+        <div class="container">
+          <h2 class="cta-title" data-i18n="cta_banner_title">
+            Notice an Unsafe or Damaged School in Your Area?
+          </h2>
+          <p class="cta-sub" data-i18n="cta_banner_subtitle">
+            It takes less than 3 minutes to submit a report and trigger civic action.
+          </p>
+          <a href="#report" class="btn-primary" data-i18n="cta_banner_btn">
+            File a Public Report Now &rarr;
+          </a>
+        </div>
+      </section>
+    </section>
+
+    <!-- =========================================================
+         VIEW 2: REPORT A COMPLAINT (#report)
+         ========================================================= -->
+    <section class="page-view" id="view-report" data-page="report">
+      <div class="container page-container">
+        <div class="page-header-box">
+          <h1 class="page-main-title" data-i18n="report_page_title">
+            Report a School Infrastructure Problem
+          </h1>
+          <p class="page-main-subtitle" data-i18n="report_page_subtitle">
+            Submit verifiable infrastructure issues for any government school in Uttar Pradesh. No account required.
+          </p>
+        </div>
+
+        <!-- Wizard Stepper Container -->
+        <div class="wizard-card" id="complaint-wizard-container">
+          <!-- Stepper Tab Headers -->
+          <div class="stepper-header" role="tablist">
+            <div class="stepper-item active" data-step="1" role="tab" aria-selected="true">
+              <span class="stepper-num">1</span>
+              <span class="stepper-label" data-i18n="step1_tab">1. Select School</span>
+            </div>
+            <div class="stepper-item" data-step="2" role="tab" aria-selected="false">
+              <span class="stepper-num">2</span>
+              <span class="stepper-label" data-i18n="step2_tab">2. Issue Details</span>
+            </div>
+            <div class="stepper-item" data-step="3" role="tab" aria-selected="false">
+              <span class="stepper-num">3</span>
+              <span class="stepper-label" data-i18n="step3_tab">3. Reporter Info</span>
+            </div>
+            <div class="stepper-item" data-step="4" role="tab" aria-selected="false">
+              <span class="stepper-num">4</span>
+              <span class="stepper-label" data-i18n="step4_tab">4. Review & Submit</span>
+            </div>
+          </div>
+
+          <form id="complaint-wizard-form" novalidate>
+            <div class="wizard-body">
+
+              <!-- =====================================
+                   STEP 1: SELECT SCHOOL
+                   ===================================== -->
+              <div class="form-step-pane active" data-step="1">
+                <div class="form-grid-2col">
+                  <div class="form-group">
+                    <label class="form-label" for="form-state" data-i18n="form_state_label">State</label>
+                    <input type="text" class="form-input" id="form-state" value="Uttar Pradesh" readonly />
+                    <span class="form-hint">Initial pilot area: Uttar Pradesh (India)</span>
+                  </div>
+
+                  <div class="form-group">
+                    <label class="form-label required" for="form-district" data-i18n="form_district_label">District</label>
+                    <select class="form-select" id="form-district" required>
+                      <option value="">Select District...</option>
+                    </select>
+                  </div>
+
+                  <div class="form-group">
+                    <label class="form-label required" for="form-block" data-i18n="form_block_label">Block / Tehsil</label>
+                    <select class="form-select" id="form-block" required>
+                      <option value="">Select District first...</option>
+                    </select>
+                  </div>
+
+                  <div class="form-group">
+                    <label class="form-label" for="form-village" data-i18n="form_village_label">Village / Town / Ward</label>
+                    <input type="text" class="form-input" id="form-village" placeholder="e.g. Daurala Rural, Ward 12" />
+                  </div>
+
+                  <div class="form-group span-full">
+                    <label class="form-label required" for="form-school-name" data-i18n="form_school_name_label">School Name</label>
+                    <input type="text" class="form-input" id="form-school-name" placeholder="e.g. Primary School Daurala No. 1" required />
+                    <span class="form-hint">Tip: You can also search registered schools from the <a href="#schools" style="color: var(--color-primary); font-weight: 600;">Find School</a> page.</span>
+                  </div>
+
+                  <div class="form-group span-full">
+                    <label class="form-label required" for="form-udise" data-i18n="form_udise_label">UDISE+ Code (11 digits)</label>
+                    <input type="text" class="form-input" id="form-udise" maxlength="11" placeholder="e.g. 09070100101" required />
+                    <span class="form-hint" data-i18n="form_udise_hint">
+                      Standard 11-digit Unified District Information System for Education code.
+                    </span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- =====================================
+                   STEP 2: COMPLAINT DETAILS
+                   ===================================== -->
+              <div class="form-step-pane" data-step="2">
+                <div class="form-group">
+                  <label class="form-label required" data-i18n="form_category_label">Complaint Category</label>
+                  <p class="form-hint">Select the category that best matches the physical issue:</p>
+                  
+                  <div class="categories-selector-grid" id="category-selector-container">
+                    <!-- Populated dynamically with 10 categories -->
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <div style="display: flex; justify-content: space-between; align-items: baseline;">
+                    <label class="form-label required" for="form-description" data-i18n="form_description_label">Detailed Problem Description</label>
+                    <span id="desc-char-count" class="form-hint">0 characters</span>
+                  </div>
+                  <textarea
+                    class="form-textarea"
+                    id="form-description"
+                    placeholder="Describe the infrastructure defect clearly (e.g. since when is it broken, how many students are affected, safety risks)..."
+                    rows="4"
+                    required
+                  ></textarea>
+                  <span class="form-hint" data-i18n="form_description_min">Minimum 20 characters required.</span>
+
+                  <!-- AI Assistant Helper Widget -->
+                  <div class="ai-assistant-widget">
+                    <div class="ai-assistant-header">
+                      <span class="ai-assistant-title" data-i18n="form_ai_helper_title">
+                        🤖 AI Intake Assistant (Suggestion Only)
+                      </span>
+                      <button type="button" class="btn-ai-enhance" id="btn-ai-enhance-desc">
+                        ✨ Enhance Description
+                      </button>
+                    </div>
+                    <div class="ai-assistant-results">
+                      <div>
+                        <span class="text-muted" data-i18n="form_ai_suggest_cat">Suggested Category:</span>
+                        <div id="ai-suggested-category" style="margin-top: 4px; font-weight: 600;">Type details to analyze...</div>
+                      </div>
+                      <div>
+                        <span class="text-muted" data-i18n="form_ai_suggest_priority">Suggested Urgency:</span>
+                        <div id="ai-suggested-priority" style="margin-top: 4px; font-weight: 600;">Medium</div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Duplicate check warning -->
+                  <div class="duplicate-warning-box" id="duplicate-warning-box">
+                    <!-- Populated dynamically if duplicate matches -->
+                  </div>
+                </div>
+
+                <div class="form-grid-2col">
+                  <div class="form-group">
+                    <label class="form-label" for="form-date-observed" data-i18n="form_date_label">Date Observed (optional)</label>
+                    <input type="date" class="form-input" id="form-date-observed" />
+                  </div>
+
+                  <div class="form-group">
+                    <label class="form-label">School Location (GPS)</label>
+                    <button type="button" class="btn-secondary" id="btn-get-location" style="width: 100%;" data-i18n="form_location_btn">
+                      📍 Get Current GPS Location
+                    </button>
+                    <div id="location-coords-display" style="margin-top: 6px; font-size: 0.8rem;"></div>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" data-i18n="form_photo_label">Upload Photographic Evidence</label>
+                  <div class="photo-dropzone" id="photo-dropzone">
+                    <div class="dropzone-icon">📷</div>
+                    <div class="dropzone-text" data-i18n="form_photo_drag">Drag & drop photos here or click to browse</div>
+                    <div class="form-hint" data-i18n="form_photo_rules">
+                      PNG, JPG, WEBP up to 5MB each (Max 4 photos). Note: Do NOT upload faces of children.
+                    </div>
+                  </div>
+                  <input type="file" id="form-photos" accept="image/png, image/jpeg, image/webp" multiple style="display: none;" />
+                  
+                  <!-- Photo Preview Grid -->
+                  <div class="photo-preview-grid" id="photo-preview-grid"></div>
+
+                  <!-- AI Photo Scan Alert Demo -->
+                  <div id="ai-image-scan-alert" style="display: none; margin-top: 10px; font-size: 0.82rem; background: #EEF2FF; border: 1px solid #C7D2FE; padding: 10px; border-radius: 6px;"></div>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="form-video-note">Video Link / Observations (optional)</label>
+                  <input type="text" class="form-input" id="form-video-note" placeholder="Optional URL or video note" />
+                </div>
+              </div>
+
+              <!-- =====================================
+                   STEP 3: REPORTER DETAILS
+                   ===================================== -->
+              <div class="form-step-pane" data-step="3">
+                <div class="form-group" style="background: #F8FAFC; padding: 16px; border-radius: var(--radius-md); border: 1px solid var(--color-border);">
+                  <div style="display: flex; align-items: flex-start; gap: 10px;">
+                    <input type="checkbox" id="form-anon-checkbox" style="margin-top: 4px; width: 18px; height: 18px;" />
+                    <label for="form-anon-checkbox" style="font-weight: 700; color: var(--color-deep); cursor: pointer;">
+                      <span data-i18n="form_anon_checkbox">Submit this complaint anonymously (Recommended for students & teachers)</span>
+                      <span class="form-hint" data-i18n="form_anon_note" style="margin-top: 2px;">
+                        Your identity and contact details will not be stored or displayed anywhere.
+                      </span>
+                    </label>
+                  </div>
+                </div>
+
+                <div id="reporter-details-box">
+                  <div class="form-grid-2col">
+                    <div class="form-group">
+                      <label class="form-label" for="form-reporter-name" data-i18n="form_name_label">Your Full Name (optional)</label>
+                      <input type="text" class="form-input" id="form-reporter-name" placeholder="e.g. Ramesh Chandra" />
+                    </div>
+
+                    <div class="form-group">
+                      <label class="form-label" for="form-reporter-role" data-i18n="form_role_label">Your Relation / Role</label>
+                      <select class="form-select" id="form-reporter-role">
+                        <option value="Parent" data-i18n="form_role_parent">Parent / Guardian</option>
+                        <option value="Student" data-i18n="form_role_student">Student</option>
+                        <option value="Teacher" data-i18n="form_role_teacher">Teacher / Staff</option>
+                        <option value="Citizen" selected data-i18n="form_role_citizen">Local Citizen / Neighbor</option>
+                        <option value="Social Worker" data-i18n="form_role_social">Social Worker / NGO Member</option>
+                        <option value="Other" data-i18n="form_role_other">Other Concerned Person</option>
+                      </select>
+                    </div>
+
+                    <div class="form-group span-full">
+                      <label class="form-label" for="form-reporter-phone" data-i18n="form_phone_label">Mobile Number (for SMS & tracking updates)</label>
+                      <input type="tel" class="form-input" id="form-reporter-phone" maxlength="10" placeholder="10-digit mobile number" />
+                      <span class="form-hint">Used strictly for automated status alerts. Never published publicly.</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Consent Statement -->
+                <div class="form-group" style="margin-top: 16px;">
+                  <div style="display: flex; align-items: flex-start; gap: 10px;">
+                    <input type="checkbox" id="form-consent-check" required style="margin-top: 4px; width: 18px; height: 18px;" />
+                    <label for="form-consent-check" style="font-size: 0.88rem; color: #334155; cursor: pointer;" data-i18n="form_consent_checkbox">
+                      I confirm that this report describes genuine infrastructure defects observed in good faith. I understand this portal is strictly for physical facilities.
+                    </label>
+                  </div>
+                </div>
+
+                <!-- Legal Notice for Serious Allegations -->
+                <div class="legal-notice-box" data-i18n="form_misconduct_warning">
+                  IMPORTANT LEGAL NOTICE: Serious allegations involving teacher misconduct, financial corruption, or harassment must NOT be reported here. Please contact official vigilance helplines (1064 / 1076) directly.
+                </div>
+              </div>
+
+              <!-- =====================================
+                   STEP 4: REVIEW & SUBMIT
+                   ===================================== -->
+              <div class="form-step-pane" data-step="4">
+                <div class="page-header-box" style="margin-bottom: 20px;">
+                  <h3 style="font-size: 1.25rem; font-weight: 800; color: var(--color-deep);">
+                    Review Complaint Details
+                  </h3>
+                  <p class="form-hint">
+                    Please double-check the school information and problem description before final submission:
+                  </p>
+                </div>
+
+                <div id="review-summary-content">
+                  <!-- Populated dynamically by complaint-form.js -->
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Wizard Footer Buttons -->
+            <div class="wizard-footer">
+              <button type="button" class="btn-secondary" id="btn-form-prev" style="display: none;" data-i18n="btn_prev">
+                &larr; Back
+              </button>
+              <div style="margin-left: auto; display: flex; gap: 12px;">
+                <button type="button" class="btn-primary" id="btn-form-next" data-i18n="btn_next">
+                  Continue &rarr;
+                </button>
+                <button type="button" class="btn-primary" id="btn-form-submit" style="display: none;" data-i18n="btn_submit">
+                  Submit Complaint &rarr;
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <!-- Submission Confirmation Card (Shown after submit) -->
+        <div class="confirmation-card" id="complaint-confirmation-screen">
+          <div class="confirm-success-icon">✓</div>
+          <h2 class="confirm-title">Complaint Submitted Successfully!</h2>
+          <p class="confirm-subtitle">
+            Your complaint has been permanently recorded in the local public registry.
+          </p>
+
+          <div class="confirm-id-box">
+            <div class="confirm-id-label">Your Unique Complaint ID</div>
+            <div class="confirm-id-value" id="confirm-complaint-id">UP-2026-000000</div>
+            <button type="button" class="btn-navy" id="btn-copy-complaint-id">
+              📋 Copy Complaint ID
+            </button>
+          </div>
+
+          <div class="confirm-summary-details">
+            <p><strong>School:</strong> <span id="confirm-school-name">-</span></p>
+            <p><strong>Category:</strong> <span id="confirm-category">-</span></p>
+            <p><strong>Date Logged:</strong> <span id="confirm-date">-</span></p>
+            <p><strong>Initial Status:</strong> <span class="badge-status status-submitted">SUBMITTED</span></p>
+          </div>
+
+          <div class="confirm-actions-row">
+            <button type="button" class="btn-primary" id="btn-confirm-track-now">
+              🔍 Track This Complaint Now
+            </button>
+            <button type="button" class="btn-secondary" id="btn-confirm-submit-another">
+              + Submit Another Complaint
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         VIEW 3: TRACK COMPLAINT (#track)
+         ========================================================= -->
+    <section class="page-view" id="view-track" data-page="track">
+      <div class="container page-container">
+        <div class="page-header-box">
+          <h1 class="page-main-title" data-i18n="track_title">
+            Track Complaint Status
+          </h1>
+          <p class="page-main-subtitle" data-i18n="track_subtitle">
+            Enter your unique 11-character Complaint ID to inspect live verification and ground actions
+          </p>
+        </div>
+
+        <!-- Search Bar Card -->
+        <div class="track-search-card">
+          <div class="track-search-row">
+            <input
+              type="text"
+              class="form-input"
+              id="track-search-input"
+              placeholder="e.g. UP-2026-104921"
+              aria-label="Enter Complaint ID"
+              style="font-family: monospace; font-size: 1.1rem; font-weight: 700;"
+            />
+            <button type="button" class="btn-primary" id="btn-track-search" data-i18n="track_submit_btn">
+              Search Status
+            </button>
+          </div>
+
+          <!-- Sample Pill Quick Clicks -->
+          <div class="track-sample-box">
+            <span data-i18n="track_sample_hint">Quick Demo Records:</span>
+            <button type="button" class="sample-track-pill" data-id="UP-2026-104921">UP-2026-104921 (Water / Action in Progress)</button>
+            <button type="button" class="sample-track-pill" data-id="UP-2026-218402">UP-2026-218402 (Building / Under Verification)</button>
+            <button type="button" class="sample-track-pill" data-id="UP-2026-391048">UP-2026-391048 (Sanitation / Resolved)</button>
+            <button type="button" class="sample-track-pill" data-id="UP-2026-883109">UP-2026-883109 (Playground / Rejected)</button>
+          </div>
+        </div>
+
+        <!-- Initial Empty State -->
+        <div id="track-empty-state" style="text-align: center; padding: 48px 0; color: #64748B;">
+          <div style="font-size: 3rem; margin-bottom: 12px;">🔎</div>
+          <h3>Enter a Complaint ID to check live inspection records</h3>
+          <p>Or click one of the quick demo records above to preview tracking features.</p>
+        </div>
+
+        <!-- Not Found State -->
+        <div id="track-notfound-state" style="display: none; text-align: center; padding: 48px 0; color: var(--color-danger);">
+          <div style="font-size: 3rem; margin-bottom: 12px;">❌</div>
+          <h3>Complaint ID Not Found</h3>
+          <p>No complaint found with ID "<span id="track-notfound-id"></span>". Please verify the 11-digit code.</p>
+        </div>
+
+        <!-- Active Tracking Results Container -->
+        <div class="track-results-box" id="track-results-container">
+          <!-- Main Complaint Info Card -->
+          <div class="track-complaint-header-card" id="track-complaint-header-card">
+            <!-- Populated dynamically by tracker.js -->
+          </div>
+
+          <!-- 5-Stage Status Timeline Card -->
+          <div class="track-section-card">
+            <h3 class="track-section-title" data-i18n="track_status_timeline">Milestone Progression Timeline</h3>
+            <div id="track-timeline-flow">
+              <!-- Populated dynamically by tracker.js -->
+            </div>
+          </div>
+
+          <!-- Photographic Evidence Section -->
+          <div class="track-section-card" id="track-evidence-section">
+            <h3 class="track-section-title" data-i18n="track_evidence_title">Attached Photographic Evidence</h3>
+            <div class="evidence-photo-grid" id="track-evidence-grid">
+              <!-- Populated dynamically by tracker.js -->
+            </div>
+          </div>
+
+          <!-- Official Remarks & Action Logs -->
+          <div class="track-section-card">
+            <h3 class="track-section-title" data-i18n="track_action_log_title">Public Officer Action Logs & Remarks</h3>
+            <div id="track-action-logs-list">
+              <!-- Populated dynamically by tracker.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         VIEW 4: SCHOOL SEARCH (#schools)
+         ========================================================= -->
+    <section class="page-view" id="view-schools" data-page="schools">
+      <div class="container page-container">
+        <div class="page-header-box">
+          <h1 class="page-main-title" data-i18n="school_search_title">
+            Find a Government School in Uttar Pradesh
+          </h1>
+          <p class="page-main-subtitle" data-i18n="school_search_subtitle">
+            Search across sample schools, inspect reported infrastructure status, or file a direct complaint
+          </p>
+        </div>
+
+        <!-- Filters Bar -->
+        <div class="search-filters-bar">
+          <div class="filters-grid">
+            <div>
+              <input
+                type="text"
+                class="form-input"
+                id="schools-search-input"
+                placeholder="Search by School Name or UDISE+ Code..."
+                data-i18n-placeholder="school_filter_search_placeholder"
+              />
+            </div>
+            <div>
+              <select class="form-select" id="schools-filter-district">
+                <option value="">All Districts</option>
+              </select>
+            </div>
+            <div>
+              <select class="form-select" id="schools-filter-block" disabled>
+                <option value="">All Blocks</option>
+              </select>
+            </div>
+            <div>
+              <button type="button" class="btn-secondary" id="btn-reset-school-filters" style="width: 100%;">
+                Reset
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Schools Results Header -->
+        <div class="schools-results-header">
+          <span class="badge-status status-action-in-progress" id="schools-count-badge">
+            Loading schools...
+          </span>
+          <span class="text-muted" style="font-size: 0.85rem;">
+            * UDISE+ sample records for Uttar Pradesh demonstration
+          </span>
+        </div>
+
+        <!-- Schools Grid -->
+        <div class="schools-grid" id="schools-grid-container">
+          <!-- Populated dynamically by school-search.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         VIEW 5: PUBLIC DASHBOARD (#dashboard)
+         ========================================================= -->
+    <section class="page-view" id="view-dashboard" data-page="dashboard">
+      <div class="container page-container">
+        <div class="page-header-box">
+          <h1 class="page-main-title" data-i18n="dash_title">
+            Public Transparency & Analytics Dashboard
+          </h1>
+          <p class="page-main-subtitle" data-i18n="dash_subtitle">
+            Open data on school infrastructure complaints, inspection rates, and department resolutions across Uttar Pradesh
+          </p>
+        </div>
+
+        <!-- Key Metrics Cards -->
+        <div class="dashboard-metrics-grid">
+          <div class="dash-metric-card">
+            <div class="dash-metric-val" id="dash-stat-total">8</div>
+            <div class="dash-metric-label">Total Reported</div>
+          </div>
+          <div class="dash-metric-card">
+            <div class="dash-metric-val" id="dash-stat-verified">7</div>
+            <div class="dash-metric-label">Verified by Officers</div>
+          </div>
+          <div class="dash-metric-card">
+            <div class="dash-metric-val" id="dash-stat-resolved" style="color: var(--color-success);">2</div>
+            <div class="dash-metric-label">Ground Repairs Done</div>
+          </div>
+          <div class="dash-metric-card">
+            <div class="dash-metric-val" id="dash-stat-pending" style="color: var(--color-warning);">5</div>
+            <div class="dash-metric-label">Under Active Work</div>
+          </div>
+          <div class="dash-metric-card">
+            <div class="dash-metric-val" id="dash-stat-rate" style="color: var(--color-accent);">25%</div>
+            <div class="dash-metric-label">Resolution Rate</div>
+          </div>
+        </div>
+
+        <!-- Interactive SVG / Visual Charts Grid -->
+        <div class="dash-charts-grid">
+          <!-- Category Breakdown Chart -->
+          <div class="chart-card">
+            <div class="chart-card-header">
+              <h3 class="chart-card-title" data-i18n="dash_chart_cat_title">Complaints by Category</h3>
+              <span class="badge-cat">10 Categories</span>
+            </div>
+            <div id="dash-chart-category-container">
+              <!-- Populated dynamically by dashboard.js -->
+            </div>
+          </div>
+
+          <!-- District Resolution Performance -->
+          <div class="chart-card">
+            <div class="chart-card-header">
+              <h3 class="chart-card-title" data-i18n="dash_chart_dist_title">District-wise Resolution Performance</h3>
+              <span class="badge-cat">UP Districts</span>
+            </div>
+            <div id="dash-chart-district-container">
+              <!-- Populated dynamically by dashboard.js -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Public Complaints Table Card -->
+        <div class="dash-table-card">
+          <div class="dash-table-header">
+            <div>
+              <h3 class="chart-card-title" data-i18n="dash_table_title">Public Complaints Registry</h3>
+              <span class="form-hint" id="dash-table-count">Loading records...</span>
+            </div>
+
+            <!-- Table Filters and Export -->
+            <div class="table-controls-row">
+              <select class="form-select" id="dash-filter-district" style="width: auto;">
+                <option value="">All Districts</option>
+                <option value="Meerut">Meerut</option>
+                <option value="Lucknow">Lucknow</option>
+                <option value="Kanpur Nagar">Kanpur Nagar</option>
+                <option value="Varanasi">Varanasi</option>
+                <option value="Prayagraj">Prayagraj</option>
+                <option value="Agra">Agra</option>
+              </select>
+
+              <select class="form-select" id="dash-filter-category" style="width: auto;">
+                <option value="">All Categories</option>
+                <option value="drinking-water">Drinking Water</option>
+                <option value="toilet-sanitation">Toilet & Sanitation</option>
+                <option value="damaged-building">Damaged Building</option>
+                <option value="electricity-problems">Electricity Problems</option>
+                <option value="furniture-benches">Furniture & Benches</option>
+                <option value="mid-day-meal">Mid-Day Meal</option>
+              </select>
+
+              <select class="form-select" id="dash-filter-status" style="width: auto;">
+                <option value="">All Statuses</option>
+                <option value="submitted">Submitted</option>
+                <option value="under-verification">Under Verification</option>
+                <option value="forwarded">Forwarded</option>
+                <option value="action-in-progress">Action In Progress</option>
+                <option value="resolved">Resolved</option>
+              </select>
+
+              <button type="button" class="btn-navy" id="btn-dash-export-csv" data-i18n="dash_export_csv">
+                📥 Export CSV
+              </button>
+            </div>
+          </div>
+
+          <div class="logs-table-wrapper">
+            <table class="public-table">
+              <thead>
+                <tr>
+                  <th>Complaint ID</th>
+                  <th>School Name</th>
+                  <th>District</th>
+                  <th>Category</th>
+                  <th>Status & Verification</th>
+                  <th>Date</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="dash-complaints-tbody">
+                <!-- Populated dynamically by dashboard.js -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         VIEW 6: ABOUT PAGE (#about)
+         ========================================================= -->
+    <section class="page-view" id="view-about" data-page="about">
+      <div class="container page-container">
+        <div class="page-header-box" style="text-align: center; max-width: 800px; margin: 0 auto 48px auto;">
+          <span class="section-kicker">About SchoolWatch AI</span>
+          <h1 class="page-main-title">
+            Empowering Public Accountability for India's Schools
+          </h1>
+          <p class="page-main-subtitle" style="margin: 0 auto;">
+            SchoolWatch AI bridges the gap between rural classrooms, community citizens, and public administration through responsible AI and verifiable transparency.
+          </p>
+        </div>
+
+        <div class="review-grid" style="margin-bottom: 48px;">
+          <div class="review-card">
+            <h4>🎯 Our Core Mission</h4>
+            <p>Every child deserves a school building with safe drinking water, hygienic toilets, sturdy classroom roofs, and working fans. SchoolWatch AI provides a frictionless reporting mechanism for any citizen — student, parent, neighbor, or social worker — without bureaucratic hurdles.</p>
+          </div>
+
+          <div class="review-card">
+            <h4>🤖 Responsible AI Architecture</h4>
+            <p>We believe technology must support human judgment, never replace it. All AI computer vision tags, category classifications, and priority indicators are strictly labeled as <strong>"AI Suggestions"</strong>. Authoritative decisions and resolutions require physical officer inspection.</p>
+          </div>
+
+          <div class="review-card">
+            <h4>🛡️ Child Protection & Privacy Standard</h4>
+            <p>In accordance with the Juvenile Justice Act and DPDP Act standards, SchoolWatch AI enforces strict data minimization: no faces of children are ever published, private complainant telephone numbers are redacted, and anonymous submission is first-class.</p>
+          </div>
+
+          <div class="review-card">
+            <h4>🗺️ Uttar Pradesh to Pan-India Vision</h4>
+            <p>Starting with a comprehensive pilot across Uttar Pradesh's basic education network, the data architecture is designed for seamless scaling across India's 28 states and union territories via standardized UDISE+ identifiers.</p>
+          </div>
+        </div>
+
+        <!-- FAQs Box -->
+        <div class="track-section-card">
+          <h3 class="track-section-title">Frequently Asked Questions (FAQ)</h3>
+
+          <div style="margin-bottom: 18px;">
+            <h4 style="font-size: 1rem; color: var(--color-deep); margin-bottom: 4px;">Q1: Can I report a school if I am not enrolled or employed there?</h4>
+            <p class="text-muted" style="font-size: 0.9rem;">Yes! Any citizen who notices a damaged or unsafe facility can file a complaint without any institutional affiliation.</p>
+          </div>
+
+          <div style="margin-bottom: 18px;">
+            <h4 style="font-size: 1rem; color: var(--color-deep); margin-bottom: 4px;">Q2: What happens after I submit a complaint?</h4>
+            <p class="text-muted" style="font-size: 0.9rem;">You receive a unique Complaint ID (e.g. UP-2026-104921). In the full production platform, the ticket is forwarded to the Block Education Officer (BEO) for inspection and fund allocation under Operation Kayakalp.</p>
+          </div>
+
+          <div style="margin-bottom: 18px;">
+            <h4 style="font-size: 1rem; color: var(--color-deep); margin-bottom: 4px;">Q3: How do I report corruption or teacher misconduct?</h4>
+            <p class="text-muted" style="font-size: 0.9rem;">Serious personal allegations must NOT be posted on infrastructure portals. Citizens should contact the UP Anti-Corruption Helpline at 1064 or the CM Helpline at 1076.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Photo Lightbox Modal -->
+  <div class="modal-overlay" id="modal-lightbox" role="dialog" aria-modal="true" aria-label="Photo Lightbox">
+    <div class="modal-content-lightbox">
+      <img id="lightbox-img" src="" alt="Enlarged evidence photo" />
+      <div class="modal-lightbox-footer">
+        <span id="lightbox-caption" style="font-size: 0.88rem; color: #334155;">Evidence view</span>
+        <button type="button" class="modal-close-btn" id="modal-lightbox-close" aria-label="Close modal">&times;</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Alert Container -->
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <!-- Professional Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h4 style="display: flex; align-items: center; gap: 8px;">
+          <span>🏫</span> SchoolWatch AI
+        </h4>
+        <p class="footer-text" data-i18n="footer_about_text">
+          SchoolWatch AI is an independent civic technology platform engineered to monitor, analyze, and accelerate the resolution of physical infrastructure problems in government schools across India.
+        </p>
+        <div class="footer-helpline-box">
+          <h4 data-i18n="footer_helplines" style="margin-bottom: 8px; font-size: 0.85rem;">Official Emergency Helplines</h4>
+          <div class="helpline-item"><span>📞</span> <strong data-i18n="footer_helpline_child">CHILDLINE: 1098 (24x7 Free Child Protection)</strong></div>
+          <div class="helpline-item"><span>📞</span> <strong data-i18n="footer_helpline_cm">UP CM Helpline: 1076</strong></div>
+          <div class="helpline-item"><span>📞</span> <strong data-i18n="footer_helpline_anti_corruption">Anti-Corruption Vigilance: 1064</strong></div>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footer_quick_links">Quick Navigation</h4>
+        <ul class="footer-links-list">
+          <li><a href="#home" data-i18n="nav_home">Home</a></li>
+          <li><a href="#about" data-i18n="nav_about">About Platform</a></li>
+          <li><a href="#report" data-i18n="nav_report">Report a Problem</a></li>
+          <li><a href="#schools" data-i18n="nav_schools">Find School</a></li>
+          <li><a href="#track" data-i18n="nav_track">Track Complaint</a></li>
+          <li><a href="#dashboard" data-i18n="nav_dashboard">Public Dashboard</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Geographical Focus</h4>
+        <p class="footer-text">
+          Currently operating initial pilot across Uttar Pradesh districts including Meerut, Lucknow, Kanpur Nagar, Varanasi, Prayagraj, Agra, Gorakhpur, and Bareilly.
+        </p>
+        <div style="margin-top: 16px;">
+          <button type="button" class="lang-toggle-btn">
+            🌐 <span class="lang-toggle-label">हिन्दी</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span data-i18n="footer_rights">
+        © 2026 SchoolWatch AI. Developed for public welfare & transparency. All rights reserved.
+      </span>
+      <span>
+        DEMO MODE – Not an official government portal.
+      </span>
+    </div>
+  </footer>
+
+  <!-- Application Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/router.js"></script>
+  <script src="js/complaint-form.js"></script>
+  <script src="js/tracker.js"></script>
+  <script src="js/school-search.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

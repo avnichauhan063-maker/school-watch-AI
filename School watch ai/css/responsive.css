@@ -1,0 +1,192 @@
+/**
+ * SchoolWatch AI - Responsive Design Stylesheet
+ * Mobile-first media queries, touch optimizations, tablet & desktop viewports.
+ */
+
+@media (max-width: 1024px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  .hero-title {
+    font-size: 2.5rem;
+  }
+  .stats-grid {
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 20px;
+  }
+  .stat-card:nth-child(3) {
+    border-right: none;
+  }
+  .steps-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .categories-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .recent-feed-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .dash-charts-grid {
+    grid-template-columns: 1fr;
+  }
+  .dashboard-metrics-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 36px;
+  }
+  .footer-col-full {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 768px) {
+  .site-header {
+    top: 0;
+  }
+  .nav-menu {
+    display: none;
+  }
+  .hamburger-btn {
+    display: block;
+  }
+  .header-actions .btn-header-cta {
+    display: none; /* Accessible in mobile drawer */
+  }
+
+  .hero-section {
+    padding: 36px 0 40px 0;
+  }
+  .hero-title {
+    font-size: 2rem;
+  }
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+  .hero-cta-group {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .hero-cta-group .btn-primary, .hero-cta-group .btn-secondary {
+    width: 100%;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .stat-card {
+    border-right: none;
+    border-bottom: 1px solid var(--color-border);
+    padding-bottom: 16px;
+  }
+
+  .steps-grid {
+    grid-template-columns: 1fr;
+  }
+  .categories-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .recent-feed-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Wizard Form Mobile */
+  .stepper-header {
+    flex-direction: row;
+    overflow-x: scroll;
+    -webkit-overflow-scrolling: touch;
+    padding: 8px 12px;
+  }
+  .stepper-label {
+    display: none; /* On small screens show numbers only for clean compactness */
+  }
+  .stepper-item.active .stepper-label {
+    display: inline-block; /* Show label only for the active step */
+  }
+
+  .wizard-body {
+    padding: 24px 16px;
+  }
+  .form-grid-2col {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .categories-selector-grid {
+    grid-template-columns: 1fr;
+  }
+  .photo-preview-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .ai-assistant-results {
+    grid-template-columns: 1fr;
+  }
+  .review-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Timeline Mobile */
+  .timeline-steps-wrapper {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    align-items: flex-start;
+  }
+  .timeline-step-node {
+    flex-direction: row;
+    text-align: left;
+    gap: 14px;
+    width: 100%;
+  }
+  .node-circle {
+    margin-bottom: 0;
+    flex-shrink: 0;
+  }
+
+  /* School Search Mobile */
+  .filters-grid {
+    grid-template-columns: 1fr;
+  }
+  .schools-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Dashboard Mobile */
+  .dashboard-metrics-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .chart-district-grid {
+    grid-template-columns: 1fr;
+  }
+  .table-controls-row {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+  .footer-bottom {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .categories-grid {
+    grid-template-columns: 1fr;
+  }
+  .dashboard-metrics-grid {
+    grid-template-columns: 1fr;
+  }
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+  .confirm-actions-row {
+    flex-direction: column;
+  }
+  .confirm-actions-row button {
+    width: 100%;
+  }
+}
